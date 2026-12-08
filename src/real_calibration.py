@@ -5,7 +5,7 @@ from __future__ import annotations
 import numpy as np
 
 # Hexfellow Firefly Y6 dual-arm controller WebSocket endpoints (CAN0=8439 left, CAN1=9439 right)
-CONTROLLER_IPV6_HOST = "fe80::cc44:e4ff:fecf:de48%enx00e04c680044"
+CONTROLLER_IPV6_HOST = "fe80::c00c:39ff:fe81:d7a5%enx00e04c680044"
 LEFT_ARM_WS_URL = f"ws://[{CONTROLLER_IPV6_HOST}]:8439"
 RIGHT_ARM_WS_URL = f"ws://[{CONTROLLER_IPV6_HOST}]:9439"
 
